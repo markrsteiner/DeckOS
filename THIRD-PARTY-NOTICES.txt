@@ -1,0 +1,159 @@
+DeckOS: other people's work inside
+==================================
+
+DeckOS is built on work that other people share. This list says what is in it, whose it is and under which terms. Keep this
+file and the LICENSES folder with every copy of DeckOS you pass on, source or firmware.
+
+DeckOS isn't made, checked or endorsed by M5Stack, Espressif or anyone else named here. Product names belong to their owners.
+
+
+1. In this folder (source) and in the firmware
+----------------------------------------------
+
+minimp3 (DeckOS/src/minimp3), commit a86cb039a949337a271c7a342a73b3392628a882, by lieff
+    https://github.com/lieff/minimp3
+    CC0 1.0, public domain: DeckOS/src/minimp3/LICENSE
+
+Remote control codes (DeckOS/remote_profiles.h), from Flipper-IRDB
+    https://github.com/Lucaslhm/Flipper-IRDB
+    CC0 1.0, public domain. Every file they came from: ralph/tools/ir_library_sources.json
+
+Airports (DeckOS/airports_data.h), from OurAirports
+    https://ourairports.com/data/
+    Public domain
+
+Letters of the NOTES editor (DeckOS/notes_font.h), made from the 5x7 letters of the Adafruit GFX Library
+    https://github.com/adafruit/Adafruit-GFX-Library
+    Copyright (c) 2012 Adafruit Industries. All rights reserved.
+    BSD 2-Clause: text A below
+
+The starting point of the chess tables (DeckOS/game_chess.h): the "Simplified Evaluation Function" by Tomasz Michniewski, as
+published on the Chess Programming Wiki. The numbers were changed for DeckOS.
+
+
+2. Libraries that build.bat downloads, in the firmware
+------------------------------------------------------
+
+M5Cardputer 1.1.1    https://github.com/m5stack/M5Cardputer
+    Copyright (c) 2023-2026 M5Stack Technology CO LTD. MIT: text B below
+    Includes the Adafruit TCA8418 keypad driver, Copyright (c) 2019 Limor Fried (Adafruit Industries).
+    BSD 3-Clause: text C below
+
+M5Unified 0.3.0      https://github.com/m5stack/M5Unified
+    Copyright (c) 2021 M5Stack. MIT: text B below
+
+M5GFX 0.3.0          https://github.com/m5stack/M5GFX
+    Copyright (c) 2021 M5Stack. MIT: text B below
+    Includes:
+    - LovyanGFX by lovyan03: LICENSES/LovyanGFX.txt
+    - QRCode, Copyright (c) 2017 Richard Moore, and Nayuki. MIT: text B below
+    - result, Copyright (c) 2017-2021 Matthew Rodusek. MIT: text B below
+    - Fonts: Font4 and Font7 by Bodmer (LICENSES/TFT_eSPI-Fonts.txt); DejaVu Sans (LICENSES/DejaVu-Fonts.txt); Orbitron,
+      Copyright (c) 2009 Matt McInerney, SIL Open Font License 1.1 (LICENSES/OFL-1.1-Orbitron.txt); FreeMono, FreeMonoBold
+      and FreeSansBold from GNU FreeFont, https://www.gnu.org/software/freefont/, GPL 3 or later with the font exception
+      (LICENSES/GPL-3.0-with-exceptions.txt), as converted by Adafruit Industries
+
+Arduino core for the ESP32 3.3.7    https://github.com/espressif/arduino-esp32
+    Copyright Espressif Systems, Hristo Gochkov, Ivan Grokhotkov, Markus Sattler and others.
+    LGPL 2.1 or later: LICENSES/LGPL-2.1.txt. Some parts Apache 2.0: LICENSES/Apache-2.0.txt
+    You may change these parts and build DeckOS with your version: its complete source and build.bat are all you need.
+
+ESP-IDF 5.5 (87912cd291)            https://github.com/espressif/esp-idf
+    Copyright Espressif Systems (Shanghai) CO LTD. Apache 2.0: LICENSES/Apache-2.0.txt
+    The same goes for its Wi-Fi, Bluetooth and radio libraries, mDNS, network provisioning and diagnostics.
+    Includes:
+    - Mbed TLS, Copyright The Mbed TLS Contributors. Apache 2.0: LICENSES/Apache-2.0.txt
+    - Apache Mynewt NimBLE, Copyright 2015-2022 The Apache Software Foundation, modifications Copyright 2017-2022 Espressif
+      Systems (Shanghai) CO., LTD. This product includes software developed at The Apache Software Foundation
+      (http://www.apache.org/). Portions of this software were developed at Runtime Inc, copyright 2015.
+      Apache 2.0: LICENSES/Apache-2.0.txt
+    - TinyCrypt: LICENSES/TinyCrypt.txt
+    - FreeRTOS, Copyright (C) Amazon.com, Inc. or its affiliates. MIT: text B below
+    - lwIP, Copyright (c) 2001, 2002 Swedish Institute of Computer Science. BSD 3-Clause: text C below
+    - wpa_supplicant, Copyright (c) 2002-2022 Jouni Malinen and contributors. BSD 3-Clause: text C below
+    - net80211, Copyright (c) 2004-2008 Sam Leffler, Errno Consulting. BSD 2-Clause: text A below
+    - TLSF, Copyright (c) 2006-2016 Matthew Conte. BSD 3-Clause: text C below
+    - SD/MMC driver, Copyright (c) 2006 Uwe Stuehler. ISC-style: use, copy, modify and distribute freely with this notice
+    - Xtensa libraries, Copyright (c) Tensilica Inc. MIT: text B below
+    - FatFs R0.15, Copyright (C) 2022, ChaN, all right reserved: text D below
+    - newlib: LICENSES/newlib.txt
+
+libgcc and libstdc++ (GCC)          https://gcc.gnu.org/
+    Copyright Free Software Foundation, Inc.
+    GPL 3 with the GCC Runtime Library Exception: LICENSES/GPL-3.0-with-exceptions.txt
+
+List of trusted certificate authorities, from Mozilla
+    https://curl.se/docs/caextract.html
+    MPL 2.0: LICENSES/MPL-2.0.txt
+
+
+3. Services DeckOS shows data from
+----------------------------------
+
+None of this data is in the source or the firmware. Your Cardputer asks for it when you open the app.
+
+Weather         Weather data by Open-Meteo.com (https://open-meteo.com/), CC BY 4.0
+                (https://creativecommons.org/licenses/by/4.0/). DeckOS rounds it and draws it its own way.
+                Their free service is for non-commercial use only.
+Planes          adsb.lol (https://adsb.lol), Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/);
+                routes from adsbdb.com
+Places          Zippopotam.us and ipwho.is
+Scores          plaintextsports.com
+Headlines       BBC, Al Jazeera, Le Monde, Deutsche Welle, CNA. The headlines are theirs, for your own reading.
+Podcast search  Apple's podcast directory
+Radio, podcasts The lists only hold links. What you hear belongs to the stations and makers.
+
+
+Text A: BSD 2-Clause
+--------------------
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following
+conditions are met:
+
+- Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+- Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following
+  disclaimer in the documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT
+SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Text B: MIT
+-----------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation
+files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+Text C: BSD 3-Clause
+--------------------
+
+The conditions and the disclaimer of text A, and:
+
+- Neither the name of the copyright holders nor the names of its contributors may be used to endorse or promote products derived
+  from this software without specific prior written permission.
+
+
+Text D: FatFs
+-------------
+
+FatFs module is an open source software. Redistribution and use of FatFs in source and binary forms, with or without
+modification, are permitted provided that the following condition is met:
+
+1. Redistributions of source code must retain the above copyright notice, this condition and the following disclaimer.
+
+This software is provided by the copyright holder and contributors "AS IS" and any warranties related to this software are
+DISCLAIMED. The copyright owner or contributors be NOT LIABLE for any damages caused by use of this software.

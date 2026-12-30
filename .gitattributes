@@ -1,0 +1,5 @@
+# Windows only runs .bat files reliably with Windows line endings, also in a downloaded ZIP
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.mp3 binary

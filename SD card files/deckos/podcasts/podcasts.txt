@@ -1,0 +1,22 @@
+# DeckOS podcasts. One per line:  SHOW NAME|FEED LINK
+# Press S in the Podcasts app to search and add shows. Lines starting with # are skipped.
+The Tim Dillon Show|https://audioboom.com/channels/5093219.rss
+Up First (NPR)|https://feeds.npr.org/510318/podcast.xml
+Planet Money (NPR)|https://feeds.npr.org/510289/podcast.xml
+The Daily (NYT)|https://feeds.simplecast.com/54nAGcIl
+# --- COMEDY (added 2026-11-28; all checked to serve MP3) ---
+The Dick Show|https://rss.libsyn.com/shows/83018/destinations/516728.xml
+The Biggest Problem in the Universe|https://rss.libsyn.com/shows/351977/destinations/2876069.xml
+Comedy Bang Bang|https://feeds.simplecast.com/byb4nhvN
+My Brother, My Brother and Me|https://feeds.simplecast.com/wjQvYtdl
+Conan O'Brien Needs a Friend|https://feeds.simplecast.com/dHoohVNH
+Bill Burr's Monday Morning|https://rss.art19.com/monday-morning
+Hello From the Magic Tavern|https://rss.art19.com/hello-from-magic-tavern
+Kill Tony|https://feeds.simplecast.com/JZSQrle9
+Your Mom's House|https://feeds.megaphone.fm/YMH5847489315
+Theo Von: This Past Weekend|https://feeds.megaphone.fm/thispastweekend
+WTF with Marc Maron|https://feeds.acast.com/public/shows/62a222737c02140013aa4c03
+The Adam Carolla Show|https://rss.pdrl.fm/c1114b/rss.art19.com/adam-carolla-show
+SmartLess|https://feeds.simplecast.com/hNaFxXpO
+Distractible|https://feeds.megaphone.fm/QCD8163454930
+Doug Loves Movies|http://feeds.feedburner.com/DougLovesMovies

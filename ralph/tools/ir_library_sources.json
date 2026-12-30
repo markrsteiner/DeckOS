@@ -1,0 +1,563 @@
+[
+  {
+    "category": "TVs",
+    "name": "Samsung TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Samsung/Samsung.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Samsung/Samsung.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Samsung"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "TVs",
+    "name": "LG TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/LG/LG.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/LG/LG.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 6
+  },
+  {
+    "category": "TVs",
+    "name": "Sony TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Sony/Sony_KD.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Sony/Sony_KD.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Sony12",
+      "Sony15"
+    ],
+    "carrier_khz": 40,
+    "key_count": 12
+  },
+  {
+    "category": "TVs",
+    "name": "Roku / TCL TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/TCL/TCL_32S327.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/TCL/TCL_32S327.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 10
+  },
+  {
+    "category": "TVs",
+    "name": "Vizio TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Vizio/Vizio.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Vizio/Vizio.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "TVs",
+    "name": "Hisense TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Hisense/Hisense_U7G.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Hisense/Hisense_U7G.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "TVs",
+    "name": "Insignia TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Insignia/Insignia.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Insignia/Insignia.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 14
+  },
+  {
+    "category": "TVs",
+    "name": "Panasonic TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Panasonic/Panasonic_TH-43HS550K.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Panasonic/Panasonic_TH-43HS550K.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw",
+      "Samsung"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "TVs",
+    "name": "Toshiba TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Toshiba/Toshiba_CT_847.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Toshiba/Toshiba_CT_847.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "TVs",
+    "name": "Sharp TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "TVs/Sharp/Aquos.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/TVs/Sharp/Aquos.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 15
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Samsung Soundbar",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/Samsung/Samsung_SK10Y.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/Samsung/Samsung_SK10Y.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Samsung"
+    ],
+    "carrier_khz": 38,
+    "key_count": 14
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Vizio Soundbar",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/Vizio/Vizio_SB4551.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/Vizio/Vizio_SB4551.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 5
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "LG Soundbar",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/LG/LG SJ4.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/LG/LG%20SJ4.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Samsung"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Sony Audio",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/Sony/Sony_Old_XBR.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/Sony/Sony_Old_XBR.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Sony12"
+    ],
+    "carrier_khz": 40,
+    "key_count": 4
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Bose Audio",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/Bose/Bose_Solo.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/Bose/Bose_Solo.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 3
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Yamaha Audio",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/Yamaha/Yamaha_RX.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/Yamaha/Yamaha_RX.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "Onkyo Receiver",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Audio_and_Video_Receivers/Onkyo/Onkyo.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Audio_and_Video_Receivers/Onkyo/Onkyo.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "Soundbars & Audio",
+    "name": "JBL Soundbar",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "SoundBars/JBL/JBL_5_1_Soundbar.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/SoundBars/JBL/JBL_5_1_Soundbar.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 9
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Lasko Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Lasko/Lasko_1885.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Lasko/Lasko_1885.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 3
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Dyson Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Dyson/Dyson_Fan_HP04.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Dyson/Dyson_Fan_HP04.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 11
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Vornado Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Vornado/Vornado_279TR.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Vornado/Vornado_279TR.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 4
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Honeywell Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Honeywell/Honeywell_Fan_C152.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Honeywell/Honeywell_Fan_C152.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 7
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Bionaire Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Bionaire/Bionaire_BW2100R.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Bionaire/Bionaire_BW2100R.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 4
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Dreo Fan",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Dreo/Dreo_Cruiser Pro_T1S_Fan.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Dreo/Dreo_Cruiser%20Pro_T1S_Fan.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 7
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Pelonis Heater",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Fans/Pelonis/Pelonis_PFS40D6ABB_Fan.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Fans/Pelonis/Pelonis_PFS40D6ABB_Fan.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 4
+  },
+  {
+    "category": "Fans & Heaters",
+    "name": "Duraflame Heater",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Heaters/Duraflame/Duraflame_Heater.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Heaters/Duraflame/Duraflame_Heater.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 2
+  },
+  {
+    "category": "AC Units",
+    "name": "LG AC",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "ACs/LG/LG_AC.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/ACs/LG/LG_AC.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 6
+  },
+  {
+    "category": "AC Units",
+    "name": "Midea AC",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "ACs/Midea/Midea_WWK08CR81N.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/ACs/Midea/Midea_WWK08CR81N.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 7
+  },
+  {
+    "category": "AC Units",
+    "name": "Frigidaire AC",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "ACs/Frigidaire/Frigidaire_AC.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/ACs/Frigidaire/Frigidaire_AC.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 11
+  },
+  {
+    "category": "AC Units",
+    "name": "Haier AC",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "ACs/Haier/Haier_AC_HPD10XCM-LW.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/ACs/Haier/Haier_AC_HPD10XCM-LW.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 6
+  },
+  {
+    "category": "Projectors",
+    "name": "Epson Projector",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Projectors/Epson/Epson.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Projectors/Epson/Epson.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "Projectors",
+    "name": "BenQ Projector",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Projectors/BenQ/BenQ.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Projectors/BenQ/BenQ.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 6
+  },
+  {
+    "category": "Projectors",
+    "name": "Optoma Projector",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Projectors/Optoma/OPTOMA_HD65.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Projectors/Optoma/OPTOMA_HD65.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "Projectors",
+    "name": "ViewSonic Proj.",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Projectors/ViewSonic/ViewSonic_M1_Mini_Plus.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Projectors/ViewSonic/ViewSonic_M1_Mini_Plus.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 12
+  },
+  {
+    "category": "Projectors",
+    "name": "Anker Projector",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Projectors/Anker/NebulaMarsLite.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Projectors/Anker/NebulaMarsLite.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 12
+  },
+  {
+    "category": "Streaming & Cable",
+    "name": "Apple TV",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Streaming_Devices/Apple/Apple_TV_4K_Gen2.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Streaming_Devices/Apple/Apple_TV_4K_Gen2.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 10
+  },
+  {
+    "category": "Streaming & Cable",
+    "name": "Roku Box",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Streaming_Devices/Roku/Roku.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Streaming_Devices/Roku/Roku.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 10
+  },
+  {
+    "category": "Streaming & Cable",
+    "name": "Xfinity Box",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "Cable_Boxes/Xfinity/Xfinity_XR2.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/Cable_Boxes/Xfinity/Xfinity_XR2.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Samsung"
+    ],
+    "carrier_khz": 38,
+    "key_count": 6
+  },
+  {
+    "category": "LED Strips",
+    "name": "24-Key RGB LED",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "LED_Lighting/Sylvania/Sylvania_24_Button_LED.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/LED_Lighting/Sylvania/Sylvania_24_Button_LED.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "LED Strips",
+    "name": "44-Key RGB LED",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "LED_Lighting/Unknown/LED_44Key.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/LED_Lighting/Unknown/LED_44Key.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  },
+  {
+    "category": "LED Strips",
+    "name": "Govee LED",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "LED_Lighting/Govee/Govee_Striplights.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/LED_Lighting/Govee/Govee_Striplights.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 10
+  },
+  {
+    "category": "LED Strips",
+    "name": "Magic Home LED",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "LED_Lighting/Unknown/Magic_Lighting_Remote.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/LED_Lighting/Unknown/Magic_Lighting_Remote.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "Raw"
+    ],
+    "carrier_khz": 38,
+    "key_count": 4
+  },
+  {
+    "category": "LED Strips",
+    "name": "Generic LED",
+    "source_repo": "https://github.com/Lucaslhm/Flipper-IRDB",
+    "source_path": "LED_Lighting/Unknown/RGB.ir",
+    "raw_url": "https://raw.githubusercontent.com/Lucaslhm/Flipper-IRDB/main/LED_Lighting/Unknown/RGB.ir",
+    "license": "CC0-1.0",
+    "protocols": [
+      "NecExtended"
+    ],
+    "carrier_khz": 38,
+    "key_count": 16
+  }
+]

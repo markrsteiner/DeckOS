@@ -1,0 +1,51 @@
+# DeckOS Grocery Master List
+# Format: [Category] headings, one item per line, # for comments.
+# Edit on the device (E in GROCERY), via Settings > SHARE FILES,
+# or pull the SD card and edit /deckos/grocery/items.txt in any text editor.
+# See README.txt in this folder. Delete items.txt to restore the starter list.
+
+[Produce]
+Apples
+Bananas
+Salad greens
+Tomatoes
+Onions
+Potatoes
+Garlic
+Carrots
+
+[Dairy & Eggs]
+Milk
+Eggs
+Butter
+Cheese
+Yogurt
+
+[Meat & Protein]
+Chicken breast
+Ground beef
+Beans
+
+[Pantry]
+Bread
+Rice
+Pasta
+Pasta sauce
+Olive oil
+Cereal or oats
+Peanut butter
+Coffee or tea
+
+[Frozen]
+Frozen vegetables
+Frozen fruit
+
+[Drinks]
+Water
+Orange juice
+
+[Household]
+Paper towels
+Toilet paper
+Dish soap
+Hand soap

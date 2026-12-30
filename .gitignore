@@ -1,0 +1,24 @@
+# build outputs and downloaded tools (build.bat recreates them)
+/build/
+/build-test/
+/tools/
+/Firmware/
+# stray PC-compiled objects
+*.obj
+# libraries: build.bat installs them
+/sketchbook/libraries/M5GFX/
+/sketchbook/libraries/M5Unified/
+/sketchbook/libraries/M5Cardputer/
+# test scratch output
+/ralph/tests/out/
+/ralph/last-compile.log
+__pycache__/
+# local Claude / dev files
+/.claude/
+# real Wi-Fi password file, if one is ever copied here
+wifi.txt
+/ralph/last-*.txt
+/ralph/last-*.log
+
+# the giver's own names and message (see DeckOS/gift_message.h)
+/DeckOS/gift_private.h

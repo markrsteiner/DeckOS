@@ -1,0 +1,32 @@
+DeckOS for the M5Stack Cardputer                                  version @VERSION@
+=====================================================================================
+
+This is the whole system. If the Cardputer ever breaks, or you put something else on it
+and want DeckOS back, this puts it back.
+
+On Windows
+  1. Copy this zip to the computer, right-click it and pick "Extract All".
+     (Put the SD card in the computer, or use SETTINGS > SHARE FILES on the Cardputer.)
+  2. Switch the Cardputer on and plug it in with a USB-C cable.
+  3. Double-click REFLASH-WINDOWS.bat and follow it. If Windows warns about it:
+     "More info", then "Run anyway".
+
+On a Mac or Linux
+  Extract the zip, open a terminal in the folder and run:  sh reflash-mac-linux.sh
+
+On anything with Chrome or Edge
+  Open https://espressif.github.io/esptool-js/ , click Connect, set the address to 0x0,
+  choose DeckOS-full.bin and click Program. This erases everything inside the Cardputer.
+
+Can't connect? Hold the G0 button on its top edge while you plug it in.
+
+What's in here
+  REFLASH-WINDOWS.bat     the installer for Windows
+  reflash-mac-linux.sh    the installer for a Mac or Linux
+  DeckOS-full.bin         everything, goes to 0x0. Erases what's inside
+  DeckOS-update.bin       DeckOS only, goes to 0x10000. Keeps the settings.
+                          Also works for SETTINGS > SYSTEM > WI-FI UPDATE
+  start-first.bin         a small note that tells it which copy of DeckOS to start
+  esptool.exe             Espressif's flashing program, version @ESPTOOL@ (GPL v2 or later,
+                          esptool-LICENSE.txt). Its source: https://github.com/espressif/esptool
+  THIRD-PARTY-NOTICES.txt and LICENSES   other people's work inside DeckOS

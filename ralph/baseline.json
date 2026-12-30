@@ -1,0 +1,41 @@
+{
+  "flash_bytes": 2161223,
+  "static_ram_bytes": 73324,
+  "big_static_symbols": {
+    "ld_mid_512": 2048,
+    "cfft_tab_256": 2048,
+    "sine_mid_512": 2048,
+    "mdct_tab_1024": 2048,
+    "vwin1024": 2048,
+    "M5": 2120,
+    "logQueue": 2400,
+    "lgfx::v1::fonts::Orbitron_Light_24Bitmaps": 2532,
+    "r_ip_funcs_ro": 2532,
+    "xAudioStack": 3300,
+    "mdct_twiddles960": 3600,
+    "cfft_tab_480": 3840,
+    "kbd_long_960": 3840,
+    "mdct_tab_1920": 3840,
+    "sine_long_960": 3840,
+    "g_cnxMgr": 3880,
+    "cfft_tab_512": 4096,
+    "kbd_long_1024": 4096,
+    "mdct_tab_2048": 4096,
+    "sincos_lookup1": 4096,
+    "sine_long_1024": 4096,
+    "vwin2048": 4096,
+    "sincos_lookup0": 4104,
+    "iq_table": 4104,
+    "port_IntStack": 4192,
+    "lgfx::v1::fonts::FreeSansBold18pt7bBitmaps": 4503,
+    "CELT_PVQ_U_DATA": 5088,
+    "vwin4096": 8192,
+    "m5::bmi270_config_file": 8192,
+    "huffTable": 8484,
+    "s_channel_state": 8520,
+    "vwin8192": 16384
+  },
+  "files_with_serial_print": [
+    "audio_output.h"
+  ]
+}

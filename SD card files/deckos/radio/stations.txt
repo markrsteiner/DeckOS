@@ -1,0 +1,159 @@
+# DeckOS stations v6  (MP3 only, no iHeart)
+# One per line:  CALLSIGN|FREQUENCY|GENRE|STREAM URL     Lines starting with # are skipped.
+# This radio plays MP3 streams only. AAC streams show AAC ONLY and stop.
+#  - Use http:// when the station offers it. https:// costs ~40 KB of memory.
+#  - StreamTheWorld stations: http://playerservices.streamtheworld.com/api/livestream-redirect/CALLFM.mp3
+# Frequency: 0.0 = internet-only, 520+ = AM, 108-140 = air traffic.
+# Delete this file to get the built-in list back.
+WRCT|88.3|College Freeform|http://stream.wrct.org:8000/wrct-hi.mp3
+WVNP|89.9|WV Public Radio|http://live.str3am.com:7820/wvpublic.mp3
+WESA|90.5|NPR News|http://ais-sa3.cdnstream1.com/2556_128.mp3
+WYEP|91.3|Adult Alternative|http://ais-sa3.cdnstream1.com/2557_128.mp3
+KDKA|93.7|Sports (The Fan)|https://live.amperwave.net/direct/audacy-kdkafmmp3-imc
+WPIT|96.5|Christian Teaching|http://playerservices.streamtheworld.com/api/livestream-redirect/WPITAM.mp3
+WSHH|99.7|Soft Hits (Wish)|http://playerservices.streamtheworld.com/api/livestream-redirect/WSHHFM.mp3
+KDKA|100.1|News Talk (AM 1020)|https://live.amperwave.net/direct/audacy-kdkaammp3-imc
+WBZZ|100.7|Top 40 (Star)|https://live.amperwave.net/direct/audacy-wbzzfmmp3-imc
+WZUM|101.1|Jazz|http://pubmusic.streamguys1.com/wzum-mp3
+WORD|101.5|Christian Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WORDFM.mp3
+WDSY|107.9|Country|https://live.amperwave.net/direct/audacy-wdsyfmmp3-imc
+#
+# --- PITTSBURGH above, everything else below ---
+#
+BBC|0.0|World News|http://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+NPR|0.0|US News 24/7|http://npr-ice.streamguys1.com/live.mp3
+WAMU|88.5|DC News (NPR)|http://wamu-1.streamguys.com
+WNYC|93.9|NY Public Radio|https://fm939.wnyc.org/wnycfm
+WNYC|820|NY News Talk|https://am820.wnyc.org/wnycam
+WFAN|660|NY Sports|http://live.amperwave.net/direct/audacy-wfanammp3-imc
+WIP|94.1|Philly Sports|https://live.amperwave.net/direct/audacy-wipfmmp3-imc
+#
+# --- BIG CITY 24/7 NEWS ---
+WINS|1010|NYC All News|http://live.amperwave.net/direct/audacy-winsammp3-imc
+WBBM|780|Chicago All News|http://live.amperwave.net/direct/audacy-wbbmammp3-imc
+KNX|97.1|LA All News|http://live.amperwave.net/direct/audacy-knxfmmp3-imc
+KCBS|740|SF All News|http://live.amperwave.net/direct/audacy-kcbsammp3-imc
+KYW|1060|Philly All News|http://live.amperwave.net/direct/audacy-kywammp3-imc
+WWJ|950|Detroit All News|http://live.amperwave.net/direct/audacy-wwjammp3-imc
+KRLD|1080|Dallas All News|http://live.amperwave.net/direct/audacy-krldammp3-imc
+WCCO|830|Minneapolis News|http://live.amperwave.net/direct/audacy-wccoammp3-imc
+KMOX|1120|St Louis News Talk|http://live.amperwave.net/direct/audacy-kmoxammp3-imc
+#
+# --- MAJOR MARKET SPORTS ---
+WSCR|670|Chicago Sports|http://live.amperwave.net/direct/audacy-wscrammp3-imc
+WEEI|93.7|Boston Sports|http://live.amperwave.net/direct/audacy-weeifmmp3-imc
+WXYT|97.1|Detroit Sports|http://live.amperwave.net/direct/audacy-wxytfmmp3-imc
+WJFK|106.7|DC Sports|http://live.amperwave.net/direct/audacy-wjfkfmmp3-imc
+KRLD|105.3|Dallas Sports|http://live.amperwave.net/direct/audacy-krldfmmp3-imc
+WZGC|92.9|Atlanta Sports|http://live.amperwave.net/direct/audacy-wzgcfmmp3-imc
+KILT|610|Houston Sports|http://live.amperwave.net/direct/audacy-kiltammp3-imc
+KGMZ|95.7|SF Sports|http://live.amperwave.net/direct/audacy-kgmzfmmp3-imc
+WKRK|92.3|Cleveland Sports|http://live.amperwave.net/direct/audacy-wkrkfmmp3-imc
+WQAM|560|Miami Sports|http://live.amperwave.net/direct/audacy-wqamammp3-imc
+#
+# --- CONSERVATIVE & POLITICAL TALK ---
+WABC|770|NYC Talk Radio|http://playerservices.streamtheworld.com/api/livestream-redirect/WABCAM.mp3
+WLS|890|Chicago Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WLSAM.mp3
+WMAL|105.9|DC Talk Radio|http://playerservices.streamtheworld.com/api/livestream-redirect/WMALFM.mp3
+KABC|790|LA Talk Radio|http://playerservices.streamtheworld.com/api/livestream-redirect/KABCAM.mp3
+WPHT|1210|Philly Talk|http://live.amperwave.net/direct/audacy-wphtammp3-imc
+WBT|1110|Charlotte Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WBTAM.mp3
+#
+# --- WALL STREET & PRESTIGE ---
+# WBBR has no MP3 feed on StreamTheWorld (AAC only):
+#WBBR|1130|Bloomberg Business|http://playerservices.streamtheworld.com/api/livestream-redirect/WBBRAMAAC.aac
+BBC4|0.0|BBC Radio 4|http://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm
+WQXR|105.9|NYC Classical|http://stream.wqxr.org/wqxr
+# KUSCMP128 isn't a StreamTheWorld station name (checked). Needs a real link:
+#KUSC|91.5|LA Classical|
+WCRB|99.5|Boston Classical|http://wgbh-live.streamguys1.com/classical-hi
+#
+# --- WORLD & MAJOR PUBLIC RADIO ---
+RFI|0.0|Radio France Intl|http://live02.rfi.fr/rfimonde-64.mp3
+RFIAF|0.0|RFI Afrique|http://live02.rfi.fr/rfiafrique-64.mp3
+FRINFO|0.0|France Info 24/7|https://direct.franceinfo.fr/live/franceinfo-midfi.mp3
+WBEZ|91.5|Chicago Public|http://stream.wbez.org/wbez128.mp3
+KQED|88.5|SF Public Radio|http://streams.kqed.org/kqedradio
+WGBH|89.7|Boston Public|http://wgbh-live.streamguys1.com/gbh-hi
+#
+# --- SCANNERS, ATC, SPACE & HACKER ---
+SF1033|0.0|Ambient + SF Scanner|http://ice1.somafm.com/sf1033-128-mp3
+NASA|0.0|Ambient + NASA Audio|http://ice1.somafm.com/missioncontrol-128-mp3
+KDFW1|126.5|DFW Tower East|http://d.liveatc.net/kdfw1
+KDFW2|124.1|DFW Tower West|http://d.liveatc.net/kdfw2
+KAFW|126.9|Alliance Heli/Twr|http://d.liveatc.net/kafw1
+DEFCON|0.0|DEF CON Hacker|http://ice1.somafm.com/defcon-128-mp3
+#
+# --- LATE-NIGHT & WILDCARDS ---
+BLENDER|0.0|Beat Blender|http://ice1.somafm.com/beatblender-128-mp3
+DOOMED|0.0|Dark Industrial|http://ice1.somafm.com/doomed-128-mp3
+SONIC|0.0|Avant-Garde Jazz|http://ice1.somafm.com/sonicuniverse-192-mp3
+U80S|0.0|Underground 80s|http://ice1.somafm.com/u80s-128-mp3
+THETRIP|0.0|Progressive House|http://ice1.somafm.com/thetrip-128-mp3
+POPTRON|0.0|Indie Electropop|http://ice1.somafm.com/poptron-128-mp3
+KPTZ|91.9|PNW Indie Radio|https://kptz.streamguys1.com/live-mp3
+WBOI|89.1|Midwest NPR/Music|https://wboi.streamguys1.com/wboifm.mp3
+#
+# AAC only (no MP3 feed found), so they can't play here:
+#WQED|89.3|Classical|http://ice-1.streamhoster.com/lv_wqed--893
+#WLTJ|92.9|Hot AC|http://ais-sa1.streamon.fm/7216_48k.aac
+#WFGI|95.5|Country|http://ice25.securenetsystems.net/WFGI
+#WRRK|96.9|Adult Hits (Bob FM)|http://wrrk.streamon.fm:8000/WRRK-48k.aac
+#WPKV|98.3|Christian (K-Love)|
+#
+# Codec not confirmed. Try it: remove the #. If it says AAC ONLY, put the # back:
+#WCGF|104.3|Variety|https://streaming.live365.com/a45160_2
+#
+# Dropped: iHeart stations (WWSW, WKST, WDVE, WPGB, WXDX, WEGW). Mostly ads, AAC only.
+# No stream link found yet:
+#WVPM|90.9|WV Public Radio|
+#WNJR|91.7|College|
+#WESD|92.1|Public Radio|
+#WPGP|92.5|Talk|
+#WKHB|94.1|Talk|
+#WOGG|94.9|Country (Froggy)|
+#WKWK|97.3|Adult Contemporary|
+#WOVK|98.7|Country|
+#WJAS|99.1|Talk|
+#WOMP|100.5|Classic Hits|
+#WVAQ|101.9|Top 40|
+#WKVE|103.1|Rock|
+#WNKV|103.5|Christian Contemporary|
+#WLSW|103.9|Adult Contemporary|
+#
+# --- TALK RADIO, MORE CITIES (checked to serve MP3, 2026-11-28) ---
+WNYM|970|NYC Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WNYMAM.mp3
+WLS|94.7|Chicago Talk FM|http://playerservices.streamtheworld.com/api/livestream-redirect/WLSFM.mp3
+WBAP|820|Dallas Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WBAPAM.mp3
+KLIF|570|Dallas Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KLIFAM.mp3
+KSKY|660|Dallas Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KSKYAM.mp3
+WFTL|850|Miami Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WFTLAM.mp3
+WCNN|680|Atlanta Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WCNNAM.mp3
+KKNT|960|Phoenix Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KKNTAM.mp3
+KSFO|560|SF Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KSFOAM.mp3
+KVI|570|Seattle Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KVIAM.mp3
+WDTK|1400|Detroit Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WDTKAM.mp3
+KSTP|1500|Minneapolis Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAM.mp3
+KNUS|710|Denver Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KNUSAM.mp3
+WBAL|1090|Baltimore News Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WBALAM.mp3
+WCBM|680|Baltimore Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WCBMAM.mp3
+KCMO|710|Kansas City Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/KCMOAM.mp3
+WIBC|93.1|Indianapolis News Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WIBCFM.mp3
+WWTN|99.7|Nashville Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WWTNFM.mp3
+WTOP|103.5|DC News|http://playerservices.streamtheworld.com/api/livestream-redirect/WTOPFM.mp3
+WPTF|680|Raleigh Talk|http://playerservices.streamtheworld.com/api/livestream-redirect/WPTFAM.mp3
+KNX|1070|LA News|http://live.amperwave.net/direct/audacy-knxammp3-imc
+#
+# --- PUBLIC RADIO & INDIE (plain http MP3) ---
+KEXP|90.3|Seattle Indie Rock|http://kexp.streamguys1.com/kexp128.mp3
+WFMU|91.1|NJ Freeform|http://stream0.wfmu.org/freeform-128k
+WWOZ|90.7|New Orleans Music|http://wwoz-sc.streamguys1.com/wwoz-hi.mp3
+WBEZ|91.5|Chicago Public Radio|http://stream.wbez.org/wbez128.mp3
+WXPN|88.5|Philly Indie + Talk|http://wxpn.xpn.org/xpnmp3hi
+Radio Paradise|0.0|Eclectic Rock|http://stream.radioparadise.com/mp3-128
+#
+# --- COMEDY ---
+Comedy 104|0.0|Comedy (Radiostorm)|http://ais-sa5.cdnstream1.com/b42761_64mp3
+181.FM|0.0|Comedy Club|http://listen.181fm.com/181-comedy_128k.mp3
+.977|0.0|Comedy Channel|http://29318.live.streamtheworld.com/977_COMEDY_SC
+#WAOB|106.7|Religious|

@@ -1,0 +1,27 @@
+#pragma once
+#include <stdint.h>
+struct ble_uuid_t { uint8_t type; }; struct ble_uuid16_t { ble_uuid_t u; uint16_t value; }; struct ble_uuid128_t { ble_uuid_t u; uint8_t value[16]; }; union ble_uuid_any_t { ble_uuid_t u; ble_uuid16_t u16; ble_uuid128_t u128; };
+#define BLE_UUID16_INIT(x) { { 16 }, x }
+#define BLE_UUID128_INIT(...) { { 128 }, { __VA_ARGS__ } }
+enum { BLE_HS_CONN_HANDLE_NONE = 0xffff, BLE_HS_EALREADY = 2, BLE_HS_ENOTCONN = 7, BLE_HS_ETIMEOUT = 13, BLE_HS_EDONE = 14, BLE_HS_FOREVER = 0x7fffffff, BLE_ERR_REM_USER_CONN_TERM = 0x13, BLE_ERR_CONN_SPVN_TMO = 8, BLE_ERR_CONN_TERM_LOCAL = 0x16, BLE_ERR_CONN_TERM_MIC = 0x3d,
+  BLE_ATT_ERR_INSUFFICIENT_AUTHEN = 5, BLE_ATT_ERR_INSUFFICIENT_ENC = 15, BLE_ATT_ERR_INSUFFICIENT_RES = 17, BLE_ATT_F_READ = 1, BLE_GAP_CONN_MODE_UND = 2, BLE_GAP_DISC_MODE_GEN = 2, BLE_GAP_EVENT_CONNECT = 0, BLE_GAP_EVENT_DISCONNECT, BLE_GAP_EVENT_CONN_UPDATE, BLE_GAP_EVENT_ADV_COMPLETE, BLE_GAP_EVENT_ENC_CHANGE, BLE_GAP_EVENT_NOTIFY_RX, BLE_GAP_EVENT_SUBSCRIBE, BLE_GAP_EVENT_REPEAT_PAIRING, BLE_GAP_REPEAT_PAIRING_RETRY = 1,
+  BLE_GATT_ACCESS_OP_READ_CHR = 0, BLE_GATT_ACCESS_OP_WRITE_CHR, BLE_GATT_ACCESS_OP_READ_DSC, BLE_GATT_ACCESS_OP_WRITE_DSC, BLE_GATT_CHR_F_READ = 2, BLE_GATT_CHR_F_WRITE_NO_RSP = 4, BLE_GATT_CHR_F_NOTIFY = 16, BLE_GATT_CHR_F_READ_ENC = 512, BLE_GATT_SVC_TYPE_PRIMARY = 1, BLE_OWN_ADDR_RANDOM = 1, BLE_SM_IO_CAP_NO_IO = 3, BLE_SM_PAIR_KEY_DIST_ENC = 1, BLE_SM_PAIR_KEY_DIST_ID = 2, ESP_COEX_PREFER_BT = 1 };
+#define BLE_HS_ATT_ERR(x) (0x100 + (x))
+#define BLE_HS_HCI_ERR(x) (0x200 + (x))
+struct os_mbuf { int length; uint8_t data[1]; };
+#define OS_MBUF_PKTLEN(m) ((m)->length)
+struct ble_addr_t { uint8_t type; uint8_t val[6]; }; struct ble_gap_conn_desc { ble_addr_t our_id_addr, peer_id_addr, our_ota_addr, peer_ota_addr; uint16_t conn_handle, conn_itvl, conn_latency, supervision_timeout; struct { unsigned encrypted : 1, authenticated : 1, bonded : 1; } sec_state; };
+struct ble_gap_upd_params { uint16_t itvl_min, itvl_max, latency, supervision_timeout, min_ce_len, max_ce_len; }; struct ble_gap_adv_params { uint8_t conn_mode, disc_mode; uint16_t itvl_min, itvl_max; uint8_t channel_map, filter_policy; };
+struct ble_gap_event { uint8_t type; struct { int status; uint16_t conn_handle; } connect; struct { int reason; ble_gap_conn_desc conn; } disconnect; struct { int status; uint16_t conn_handle; } conn_update; struct { int status; uint16_t conn_handle; } enc_change; struct { os_mbuf* om; uint16_t attr_handle, conn_handle; } notify_rx; struct { uint16_t conn_handle, attr_handle; uint8_t reason, prev_notify, cur_notify; } subscribe; struct { uint16_t conn_handle; } repeat_pairing; struct { int reason; } adv_complete; };
+struct ble_gatt_error { uint16_t status, att_handle; }; struct ble_gatt_attr { uint16_t handle, offset; os_mbuf* om; }; struct ble_gatt_svc { uint16_t start_handle, end_handle; ble_uuid_any_t uuid; }; struct ble_gatt_chr { uint16_t def_handle, val_handle; uint8_t properties; ble_uuid_any_t uuid; }; struct ble_gatt_dsc { uint16_t handle; ble_uuid_any_t uuid; };
+struct ble_gatt_access_ctxt; typedef int (*ble_gatt_access_fn)(uint16_t, uint16_t, ble_gatt_access_ctxt*, void*);
+struct ble_gatt_dsc_def { const ble_uuid_t* uuid; uint8_t att_flags, min_key_size; ble_gatt_access_fn access_cb; void* arg; }; struct ble_gatt_chr_def { const ble_uuid_t* uuid; ble_gatt_access_fn access_cb; void* arg; ble_gatt_dsc_def* descriptors; uint32_t flags; uint8_t min_key_size; uint16_t* val_handle; }; struct ble_gatt_svc_def { uint8_t type; const ble_uuid_t* uuid; const ble_gatt_svc_def** includes; const ble_gatt_chr_def* characteristics; };
+struct ble_gatt_access_ctxt { uint8_t op; os_mbuf* om; const ble_gatt_chr_def* chr; const ble_gatt_dsc_def* dsc; };
+struct PcBleConfig { void (*sync_cb)(); void (*reset_cb)(int); int (*store_status_cb)(void*, void*); uint8_t sm_io_cap; unsigned sm_bonding, sm_mitm, sm_sc, sm_our_key_dist, sm_their_key_dist; }; inline PcBleConfig ble_hs_cfg;
+inline int ble_store_util_status_rr(void*, void*) { return 0; } extern "C" inline void ble_store_config_init() {}
+inline uint16_t ble_uuid_u16(const ble_uuid_t* u) { return u->type == 16 ? ((const ble_uuid16_t*)u)->value : 0; }
+template <class... A> int pcNoPhone(A...) { return 0; }
+#define PC_BLE(name) template <class... A> int name(A...) { return 0; }
+PC_BLE(ble_uuid_cmp) PC_BLE(ble_gap_adv_set_data) PC_BLE(ble_gap_adv_rsp_set_data) PC_BLE(ble_gap_adv_start) PC_BLE(ble_gap_adv_stop) PC_BLE(ble_gap_update_params) PC_BLE(ble_gap_security_initiate) PC_BLE(ble_gap_terminate) PC_BLE(ble_gattc_write_flat) PC_BLE(ble_gattc_read_by_uuid) PC_BLE(ble_gattc_disc_svc_by_uuid) PC_BLE(ble_gattc_disc_all_dscs) PC_BLE(ble_gattc_disc_all_chrs) PC_BLE(ble_gattc_exchange_mtu) PC_BLE(ble_store_util_delete_peer) PC_BLE(ble_hs_util_ensure_addr) PC_BLE(ble_hs_id_infer_auto) PC_BLE(ble_hs_id_set_rnd) PC_BLE(ble_svc_gap_device_name_set) PC_BLE(ble_att_set_preferred_mtu) PC_BLE(ble_gatts_count_cfg) PC_BLE(ble_gatts_add_svcs) PC_BLE(ble_gatts_notify_custom) PC_BLE(os_mbuf_append) PC_BLE(os_mbuf_copydata) PC_BLE(nimble_port_init) PC_BLE(nimble_port_freertos_init) PC_BLE(esp_coex_preference_set)
+template <class... A> int ble_gap_conn_find(A...) { return BLE_HS_ENOTCONN; }
+inline void ble_svc_gap_init() {} inline void ble_svc_gatt_init() {} inline void nimble_port_run() {} inline void nimble_port_freertos_deinit() {} inline os_mbuf* ble_hs_mbuf_from_flat(const void*, uint16_t) { return nullptr; }
